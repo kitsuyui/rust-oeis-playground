@@ -29,4 +29,9 @@ mod tests {
         assert_eq!(a000079::<u8>(8_u8), None);
         assert_eq!(a000079::<u32>(32_u32), None);
     }
+
+    #[test]
+    fn test_a000079_index_exceeds_u32() {
+        assert_eq!(a000079::<u64>(u64::from(u32::MAX) + 1), None);
+    }
 }
